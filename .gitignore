@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+.env
+
+outputs/
+wandb/
+.cache/
+logs/
+.langgraph_api/
+
+data/memory/
+data/milvus/
+data/postgres/
+data/self_improve/raw_trajectories/
+data/neo4j/csv/
+data/neo4j/cypher/
+
+# Optional generated reports
+docs/INTEGRATION_TEST_RESULT.json
